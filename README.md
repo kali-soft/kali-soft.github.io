@@ -1,34 +1,34 @@
-# Brandi - OnePage Bootstrap Business Template
+# kali-soft.com
 
-Looking for something unique for your next business and corporate website? Meet Brandi, the free responsive one-page bootstrap business template. Twitter Bootstrap v3.x framework powers the template. No extra code, no additional feature which provides end-users a dominant power to build any kind of awesome website having ease in mind. The bootstrap-based one-page HTML template is lightweight and fast loading perfectly suited for the site whether they have high or low traffic. Business, corporate, portfolio, agency, blog, app showcase, photography, resume, creative agency, portfolio showcase, and creative platform are the perfect place to suit the niches of this HTML theme.
+The website for Kali-Soft, a software studio building applications for real estate management, video games and virtual reality.
 
-PSD credit: <https://dribbble.com/themecurve>
+It is a single static page served by GitHub Pages from the `master` branch, on the custom domain in `CNAME`. There is no build step: edit the files and push.
 
-<img src="https://cloud.githubusercontent.com/assets/10640964/5989549/0f93dfc8-a9b6-11e4-8f1e-75189f6a5759.jpg" alt="Free bootstrap business template by themefisher">
+## Files
 
-**NOTE:** Please remember to **STAR** this project and **FOLLOW** [my Github](https://github.com/themefisher) to keep you updated with this template.
+| Path | What it is |
+|---|---|
+| `index.html` | The page: header, hero, "What we build", contact, footer. Also holds the meta tags, link-preview tags and search-engine data. |
+| `css/site.css` | All styles. Colours, fonts and spacing are set as variables at the top. |
+| `js/site.js` | Mobile menu, current-section highlight, scroll-in fades and the contact form. No libraries. |
+| `fonts/` | Inter, Space Grotesk and JetBrains Mono, hosted here, with their SIL Open Font License files. |
+| `img/mark.webp` | The logo mark used on the page. |
+| `img/logo.png` | The original full-size logo artwork. |
+| `img/og-image.jpg` | The image shown when the site is shared in chats and on social media. |
+| `img/icon-512.png`, `favicon.ico`, `apple-touch-icon.png` | Icons for search results, browser tabs and phone home screens. |
 
-## Demo & Download
+## Preview locally
 
-A fully functional demo is available at <a href="http://demo.themefisher.com/brandi">Demo</a>
-You can visit our website to download this theme <a href="https://themefisher.com/products/brandi/">Download Now</a>
+```sh
+python3 -m http.server 8000
+```
 
-<!-- reporting issue -->
-## Reporting Issues
+Then open <http://localhost:8000>.
 
-We use GitHub Issues as the official bug tracker for the blue-pro Template. Please Search [existing issues](https://github.com/themefisher/blue-pro/issues). It’s possible someone has already reported the same problem.
-If your problem or idea has not been addressed yet, feel free to [open a new issue](https://github.com/themefisher/blue-pro/issues).
+## Notes
 
-<!-- support -->
-## Technical Support or Questions (Paid)
+- **Contact form:** GitHub Pages can't run server code, so the form opens the visitor's email app with their message ready to send to support@kali-soft.com. To have messages sent straight from the page, point the form at a form service such as Formspree or Web3Forms; the handler is at the bottom of `js/site.js`.
+- **Brand colours** are all sampled from the logo: ink `#06232D`, petrol `#004258`, gold `#D3C970`, olive `#746B19`, plus cream `#F4F1E1` behind the mark. The logo's S matches the dark background, so the mark always sits on a cream tile.
+- **Motion** is skipped for visitors who turn on "reduce motion" in their device settings, and nothing on the page depends on JavaScript to be visible.
 
-If you have questions or need help integrating the product please [contact us](mailto:mehedi@themefisher.com) instead of opening an issue.
-
-<!-- licence -->
-## License
-
-Copyright (c) 2016 - Present, Designed & Developed by [Themefisher](https://themefisher.com)
-
-**Code License:** Released under the [MIT](https://github.com/themefisher/blue-pro/blob/main/LICENSE) license.
-
-**Image license:** The images are only for demonstration purposes. They have their license, we don't have permission to share those images.
+The site began as the free "Brandi" template by Themefisher (MIT license, see `LICENSE`). The 2026 redesign replaced all of the template's code and images.
