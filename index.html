@@ -14,16 +14,15 @@
     <!-- Page Title -->
     <title>Kali-Soft</title>
     <!-- Meta Description -->
-    <meta name="description" content="Blue One Page Creative HTML5 Template">
-    <meta name="keywords"
-        content="one page, single page, onepage, responsive, parallax, creative, business, html5, css3, css3 animation">
-    <meta name="author" content="Muhammad Morshed">
+    <meta name="description"
+        content="Kali-Soft is a software studio building applications for real estate management, video games, and virtual reality.">
+    <meta name="author" content="Kali-Soft">
     <!-- Mobile Specific Meta -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <!-- Google Font -->
 
-    <link href='http://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800' rel='stylesheet' type='text/css'>
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800&display=swap' rel='stylesheet' type='text/css'>
 
     <!-- CSS
 		================================================== -->
@@ -80,7 +79,6 @@
                 <ul id="nav" class="nav navbar-nav">
                     <li class="current"><a href="#body">Home</a></li>
                     <li><a href="#features">Projects</a></li>
-                    <li><a href="#works">Work</a></li>
                     <li><a href="#contact">Contact Us</a></li>
                 </ul>
             </nav>
@@ -330,50 +328,47 @@
                     <div class="contact-address">
                         <h3>Tell us your thoughts!</h3>
                         <p>Reach us at:</p>
-                        <p>support@kali-soft.com</p>
-                        <p>(949)350-3140</p>
+                        <p><a href="mailto:support@kali-soft.com">support@kali-soft.com</a></p>
+                        <p><a href="tel:+19493503140">(949) 350-3140</a></p>
                     </div>
                 </div>
                 <!-- end contact address -->
 
                 <!-- contact form -->
-                <div class="col-lg-8 col-md-8 col-sm-7 col-xs-12 wow fadeInDown animated" data-wow-duration="500ms"
+                <div class="col-lg-9 col-md-9 col-sm-8 col-xs-12 wow fadeInDown animated" data-wow-duration="500ms"
                     data-wow-delay="300ms">
                     <div class="contact-form">
                         <h3>Say hello!</h3>
-                        <form action="#" id="contact-form">
+                        <!-- Without JavaScript this falls back to the visitor's email app; with it, see the
+                             script at the bottom of the page. GitHub Pages cannot run server-side code. -->
+                        <form action="mailto:support@kali-soft.com" method="post" enctype="text/plain"
+                            id="contact-form">
                             <div class="input-group name-email">
                                 <div class="input-field">
-                                    <input type="text" name="name" id="name" placeholder="Name" class="form-control">
+                                    <label for="name" class="sr-only">Name</label>
+                                    <input type="text" name="name" id="name" placeholder="Name" class="form-control"
+                                        autocomplete="name" minlength="2" required>
                                 </div>
                                 <div class="input-field">
+                                    <label for="email" class="sr-only">Email</label>
                                     <input type="email" name="email" id="email" placeholder="Email"
-                                        class="form-control">
+                                        class="form-control" autocomplete="email" required>
                                 </div>
                             </div>
                             <div class="input-group">
-                                <textarea name="message" id="message" placeholder="Message"
-                                    class="form-control"></textarea>
+                                <label for="message" class="sr-only">Message</label>
+                                <textarea name="message" id="message" placeholder="Message" class="form-control"
+                                    required></textarea>
                             </div>
                             <div class="input-group">
                                 <input type="submit" id="form-submit" class="pull-right" value="Send message">
                             </div>
+                            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
                         </form>
                     </div>
                 </div>
                 <!-- end contact form -->
 
-                <!-- footer social links -->
-                <div class="col-lg-1 col-md-1 col-sm-1 col-xs-12 wow fadeInRight animated" data-wow-duration="500ms"
-                    data-wow-delay="600ms">
-                    <ul class="footer-social">
-                        <li><a href="https://www.behance.net/Themefisher"><i class="fa fa-behance fa-2x"></i></a></li>
-                        <li><a href="https://www.twitter.com/Themefisher"><i class="fa fa-twitter fa-2x"></i></a></li>
-                        <li><a href="https://dribbble.com/themefisher"><i class="fa fa-dribbble fa-2x"></i></a></li>
-                        <li><a href="https://www.facebook.com/Themefisher"><i class="fa fa-facebook fa-2x"></i></a></li>
-                    </ul>
-                </div>
-                <!-- end footer social links -->
 
             </div>
         </div>
@@ -410,11 +405,6 @@
     <script src="js/jquery-countTo.js"></script>
     <!-- jquery.appear -->
     <script src="js/jquery.appear.js"></script>
-    <!-- Contact form validation -->
-    <script src="http://cdnjs.cloudflare.com/ajax/libs/jquery.form/3.32/jquery.form.js"></script>
-    <script src="http://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.11.1/jquery.validate.min.js"></script>
-    <!-- Google Map -->
-    <script type="text/javascript" src="http://maps.googleapis.com/maps/api/js?sensor=false"></script>
     <!-- jquery easing -->
     <script src="js/jquery.easing.min.js"></script>
     <!-- jquery easing -->
@@ -433,61 +423,49 @@
     <!-- Custom Functions -->
     <script src="js/custom.js"></script>
 
-    <script type="text/javascript">
-        $(function () {
-            /* ========================================================================= */
-            /*	Contact Form
-            /* ========================================================================= */
+    <script>
+        /* ========================================================================= */
+        /*	Contact Form
+        /*	GitHub Pages is static, so the message is handed to the visitor's email
+        /*	app, pre-filled. Swap this for a form service later if wanted.
+        /* ========================================================================= */
+        (function () {
+            var form = document.getElementById('contact-form');
+            var status = document.getElementById('form-status');
+            var to = 'support@kali-soft.com';
 
-            $('#contact-form').validate({
-                rules: {
-                    name: {
-                        required: true,
-                        minlength: 2
-                    },
-                    email: {
-                        required: true,
-                        email: true
-                    },
-                    message: {
-                        required: true
-                    }
-                },
-                messages: {
-                    name: {
-                        required: "come on, you have a name don't you?",
-                        minlength: "your name must consist of at least 2 characters"
-                    },
-                    email: {
-                        required: "no email, no message"
-                    },
-                    message: {
-                        required: "um...yea, you have to write something to send this form.",
-                        minlength: "thats all? really?"
-                    }
-                },
-                submitHandler: function (form) {
-                    $(form).ajaxSubmit({
-                        type: "POST",
-                        data: $(form).serialize(),
-                        url: "process.php",
-                        success: function () {
-                            $('#contact-form :input').attr('disabled', 'disabled');
-                            $('#contact-form').fadeTo("slow", 0.15, function () {
-                                $(this).find(':input').attr('disabled', 'disabled');
-                                $(this).find('label').css('cursor', 'default');
-                                $('#success').fadeIn();
-                            });
-                        },
-                        error: function () {
-                            $('#contact-form').fadeTo("slow", 0.15, function () {
-                                $('#error').fadeIn();
-                            });
-                        }
-                    });
-                }
+            function field(id) { return document.getElementById(id); }
+
+            // "required" accepts whitespace-only input, so check trimmed values too.
+            ['name', 'message'].forEach(function (id) {
+                field(id).addEventListener('input', function () { this.setCustomValidity(''); });
             });
-        });
+
+            form.addEventListener('submit', function (event) {
+                event.preventDefault();
+
+                var name = field('name').value.trim();
+                var email = field('email').value.trim();
+                var message = field('message').value.trim();
+
+                if (name.length < 2) {
+                    field('name').setCustomValidity('Please enter your name.');
+                } else if (!message) {
+                    field('message').setCustomValidity('Please write a message.');
+                }
+                if (!form.reportValidity()) return;
+
+                var subject = 'Website message from ' + name;
+                var body = message + '\n\n---\nFrom: ' + name + '\nEmail: ' + email;
+
+                window.location.href = 'mailto:' + to +
+                    '?subject=' + encodeURIComponent(subject) +
+                    '&body=' + encodeURIComponent(body);
+
+                status.innerHTML = 'Your email app should open with your message ready to send. ' +
+                    'If it doesn\u2019t, email us at <a href="mailto:' + to + '">' + to + '</a>.';
+            });
+        })();
     </script>
 </body>
 

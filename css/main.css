@@ -93,7 +93,7 @@ body > section,
 	font-weight: 600;
 	line-height: 24px;
 	font-size: 18px;
-	color: #5b646e;
+	color: #bdc9d1;
 }
 
 .devider {
@@ -632,7 +632,7 @@ top: -8px;
 }
 
 .contact-address h3 {
-  color: #062033;
+  color: #d3c970;
   font-size: 22px;
   line-height: 32px;
   margin-bottom: 25px;
@@ -642,10 +642,20 @@ top: -8px;
   line-height: 24px;
 }
 
+.contact-address a {
+  border-bottom: 1px solid rgba(211, 201, 112, 0.5);
+}
+
+.contact-address a:focus,
+.contact-address a:hover {
+  color: #d3c970;
+  border-bottom-color: #d3c970;
+}
+
 .contact-form {}
 
 .contact-form h3 {
-  color: #062033;
+  color: #d3c970;
   font-size: 24px;
   font-weight: 700;
   line-height: 32px;
@@ -657,6 +667,7 @@ top: -8px;
 }
 
 .contact-form .form-control {
+  color: #06232d;
   border-color: -moz-use-text-color -moz-use-text-color #cccccc;
   border-radius: 0;
   border-style: none none solid;
@@ -685,15 +696,49 @@ label.error {
   text-transform: capitalize;
 }
 
+.contact-form .form-control::placeholder {
+  color: #5f6b73;
+  opacity: 1;
+}
+
 .contact-form #form-submit {
-  background: url("../img/envelop.png") no-repeat scroll 0 15px transparent;
+  background-color: #d3c970;
   border: 0 none;
-  color: #000;
+  border-radius: 2px;
+  color: #06232d;
   font-size: 16px;
+  font-weight: 700;
   line-height: 24px;
-  padding: 10px;
+  margin-top: 10px;
+  padding: 10px 24px;
+  transition: background-color .2s ease-in;
+}
+
+.contact-form #form-submit:hover {
+  background-color: #e2da92;
+}
+
+.contact-form #form-submit:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.contact-form .form-status {
+  clear: both;
+  color: #fff;
+  font-size: 15px;
+  line-height: 24px;
+  padding-top: 15px;
   text-align: right;
-  width: 150px;
+}
+
+.contact-form .form-status:empty {
+  display: none;
+}
+
+.contact-form .form-status a {
+  color: #d3c970;
+  border-bottom: 1px solid #d3c970;
 }
 
 .footer-social {
