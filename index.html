@@ -1,472 +1,250 @@
 <!DOCTYPE html>
-<!--[if lt IE 7]>      <html lang="en" class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html lang="en" class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html lang="en" class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]><!-->
-<html lang="en" class="no-js">
-<!--<![endif]-->
+<html lang="en">
 
 <head>
-    <!-- meta charec set -->
     <meta charset="utf-8">
-    <!-- Always force latest IE rendering engine or request Chrome Frame -->
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <!-- Page Title -->
-    <title>Kali-Soft</title>
-    <!-- Meta Description -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kali-Soft | Software for real estate, games, and virtual reality</title>
     <meta name="description"
         content="Kali-Soft is a software studio building applications for real estate management, video games, and virtual reality.">
-    <meta name="author" content="Kali-Soft">
-    <!-- Mobile Specific Meta -->
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="canonical" href="https://kali-soft.com/">
+    <meta name="theme-color" content="#06232D">
 
-    <!-- Google Font -->
+    <!-- Link previews -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Kali-Soft">
+    <meta property="og:url" content="https://kali-soft.com/">
+    <meta property="og:title" content="Kali-Soft | Software for real estate, games, and virtual reality">
+    <meta property="og:description"
+        content="A team of software engineers turning practical problems and creative ideas into applications people actually use.">
+    <meta property="og:image" content="https://kali-soft.com/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Kali-Soft: We build software for real estate, games, and virtual reality.">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <link href='https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800&display=swap' rel='stylesheet' type='text/css'>
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-    <!-- CSS
-		================================================== -->
-    <!-- Fontawesome Icon font -->
-    <link rel="stylesheet" href="css/font-awesome.min.css">
-    <!-- Twitter Bootstrap css -->
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <!-- jquery.fancybox  -->
-    <link rel="stylesheet" href="css/jquery.fancybox.css">
-    <!-- animate -->
-    <link rel="stylesheet" href="css/animate.css">
-    <!-- Main Stylesheet -->
-    <link rel="stylesheet" href="css/main.css">
-    <!-- media-queries -->
-    <link rel="stylesheet" href="css/media-queries.css">
+    <!-- Fonts load first so headings don't jump; the mono font is small and can wait -->
+    <link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/site.css">
 
-    <!-- Modernizer Script for old Browsers -->
-    <script src="js/modernizr-2.6.2.min.js"></script>
+    <script>document.documentElement.className = 'js';</script>
+    <script src="js/site.js" defer></script>
 
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Kali-Soft",
+        "url": "https://kali-soft.com/",
+        "logo": "https://kali-soft.com/img/icon-512.png",
+        "description": "Software and application development for real estate management, video games, and virtual reality.",
+        "email": "support@kali-soft.com",
+        "telephone": "+1-949-350-3140"
+    }
+    </script>
 </head>
 
-<body id="body">
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- preloader -->
-    <div id="preloader">
-        <img src="img/preloader.gif" alt="Preloader">
-    </div>
-    <!-- end preloader -->
+    <header class="site-header" id="site-header">
+        <div class="wrap">
+            <a class="brand" href="#top">
+                <span class="brand-tile"><img src="img/mark.webp" alt="" width="24" height="27"></span>
+                Kali-Soft
+            </a>
 
-    <!-- 
-        Fixed Navigation
-        ==================================== -->
-    <header id="navigation" class="navbar-fixed-top navbar">
-        <div class="container">
-            <div class="navbar-header">
-                <!-- responsive nav button -->
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-                    <span class="sr-only">Toggle navigation</span>
-                    <i class="fa fa-bars fa-2x"></i>
-                </button>
-                <!-- /responsive nav button -->
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span class="sr-only">Menu</span>
+                <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" aria-hidden="true">
+                    <path d="M4 7h16M4 12h16M4 17h16" />
+                </svg>
+                <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" aria-hidden="true">
+                    <path d="M6 6l12 12M18 6L6 18" />
+                </svg>
+            </button>
 
-                <!-- logo -->
-                <a class="navbar-brand" href="#body">
-                    <h1 id="logo">
-                        <img src="img/logo.png" alt="Kali-Soft">
-                    </h1>
-                </a>
-                <!-- /logo -->
-            </div>
-
-            <!-- main nav -->
-            <nav class="collapse navbar-collapse navbar-right" role="navigation">
-                <ul id="nav" class="nav navbar-nav">
-                    <li class="current"><a href="#body">Home</a></li>
-                    <li><a href="#features">Projects</a></li>
-                    <li><a href="#contact">Contact Us</a></li>
-                </ul>
+            <nav class="nav" id="site-nav" aria-label="Main">
+                <a class="nav-link" href="#build">What we build</a>
+                <a class="nav-link" href="#contact">Contact</a>
+                <a class="btn btn-primary btn-sm" href="#contact">Get in touch</a>
             </nav>
-            <!-- /main nav -->
-
         </div>
     </header>
-    <!--
-        End Fixed Navigation
-        ==================================== -->
 
-
-
-    <!--
-        Home Slider
-        ==================================== -->
-
-
-    <section id="home" class="home">
-        <div class="home-caption">
-            <h2 data-wow-duration="700ms" data-wow-delay="500ms" class="wow bounceInDown animated">
-                <span>Kali-Soft</span>
-            </h2>
-            <h3 data-wow-duration="1000ms" class="wow slideInLeft animated">
-                <span class="color">Software</span> and <span class="color">Application</span> development.
-            </h3>
-            <p data-wow-duration="1000ms" class="wow slideInRight animated">
-                We are a team of software engineers
-            </p>
-        </div>
-    </section>
-
-    <!--
-        End Home SliderEnd
-        ==================================== -->
-
-    <!--
-        Features
-        ==================================== -->
-
-    <section id="features" class="features">
-        <div class="container">
-            <div class="row">
-
-                <div class="sec-title text-center mb50 wow bounceInDown animated" data-wow-duration="500ms">
-                    <h2>Projects</h2>
-                    <div class="devider"><i class="fa fa-heart-o fa-lg"></i></div>
-                </div>
-
-                <!-- service item -->
-                <div class="col-md-4 wow fadeInLeft" data-wow-duration="500ms">
-                    <div class="service-item">
-                        <div class="service-icon">
-                            <i class="fa fa-github fa-2x"></i>
-                        </div>
-
-                        <div class="service-desc">
-                            <h3>Real Estate Management</h3>
-                            <p>Building innovative software solutions to solve the multitudes of problems faced by 
-                                real estate managers and their tenants, ranging from property management to rent collection.</p>
+    <main id="main">
+        <div class="hero" id="top">
+            <div class="wrap">
+                <section class="hero-grid" aria-labelledby="hero-title">
+                    <div>
+                        <p class="eyebrow rise">Software &amp; application development</p>
+                        <h1 class="rise d1" id="hero-title">We build software for <em>real estate</em>,
+                            <em>games</em>, and <em>virtual&nbsp;reality</em>.</h1>
+                        <p class="hero-lede rise d2">Kali-Soft is a team of software engineers turning practical
+                            problems and creative ideas into applications people actually use.</p>
+                        <div class="hero-ctas rise d3">
+                            <a class="btn btn-primary" href="#contact">Start a project
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M5 12h14M13 6l6 6-6 6" />
+                                </svg>
+                            </a>
+                            <a class="btn btn-ghost" href="#build">What we build</a>
                         </div>
                     </div>
-                </div>
-                <!-- end service item -->
-
-                <!-- service item -->
-                <div class="col-md-4 wow fadeInUp" data-wow-duration="500ms" data-wow-delay="500ms">
-                    <div class="service-item">
-                        <div class="service-icon">
-                            <i class="fa fa-pencil fa-2x"></i>
-                        </div>
-
-                        <div class="service-desc">
-                            <h3>Video Games</h3>
-                            <p>Making creative strides with unique ideas in the realm of video game development, prototyping
-                                scores of video games driven by rock-solid video game design fundamentals and innovative mechanics.
-                            </p>
+                    <div class="hero-mark rise d4" aria-hidden="true">
+                        <div class="hero-mark-tile">
+                            <img src="img/mark.webp" alt="" width="567" height="640" fetchpriority="high">
                         </div>
                     </div>
-                </div>
-                <!-- end service item -->
+                </section>
 
-                <!-- service item -->
-                <div class="col-md-4 wow fadeInRight" data-wow-duration="500ms" data-wow-delay="900ms">
-                    <div class="service-item">
-                        <div class="service-icon">
-                            <i class="fa fa-bullhorn fa-2x"></i>
-                        </div>
-
-                        <div class="service-desc">
-                            <h3>Virtual Reality</h3>
-                            <p>Taking steps into the future with virtual reality application and experience development. 
-                                Merging foundational software development skill with the technology of today, reality becomes what we make of it.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                <!-- end service item -->
-
+                <section class="build rise d5" id="build" aria-labelledby="build-title">
+                    <h2 class="eyebrow" id="build-title">What we build</h2>
+                    <ul class="focus">
+                        <li class="focus-item">
+                            <span class="focus-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="4" y="3" width="16" height="18" rx="1.5" />
+                                    <path d="M10 21v-4h4v4" />
+                                    <path d="M8.5 7.5h.01M12 7.5h.01M15.5 7.5h.01M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01" />
+                                </svg>
+                            </span>
+                            <div>
+                                <h3>Real estate management</h3>
+                                <p>Software that solves everyday problems for property managers and their tenants,
+                                    from property management to rent collection.</p>
+                            </div>
+                        </li>
+                        <li class="focus-item">
+                            <span class="focus-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7 7h10a5 5 0 0 1 5 5v1.6a3.4 3.4 0 0 1-6.1 2.1L14.6 14H9.4l-1.3 1.7A3.4 3.4 0 0 1 2 13.6V12a5 5 0 0 1 5-5z" />
+                                    <path d="M7.5 9.5v3.5M5.75 11.25h3.5" />
+                                    <path d="M15.5 11.5h.01M18 10h.01" />
+                                </svg>
+                            </span>
+                            <div>
+                                <h3>Video games</h3>
+                                <p>Original games and rapid prototypes, built on solid design fundamentals and
+                                    inventive mechanics.</p>
+                            </div>
+                        </li>
+                        <li class="focus-item">
+                            <span class="focus-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M2.5 9.5A2.5 2.5 0 0 1 5 7h14a2.5 2.5 0 0 1 2.5 2.5v5A2.5 2.5 0 0 1 19 17h-3.6l-1.7-2.4a2 2 0 0 0-3.4 0L8.6 17H5a2.5 2.5 0 0 1-2.5-2.5z" />
+                                    <circle cx="7.75" cy="12" r="1.6" />
+                                    <circle cx="16.25" cy="12" r="1.6" />
+                                </svg>
+                            </span>
+                            <div>
+                                <h3>Virtual reality</h3>
+                                <p>VR applications and experiences that pair solid software engineering with
+                                    today&rsquo;s immersive technology.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
             </div>
         </div>
-    </section>
 
-    <!--
-        End Features
-        ==================================== -->
-
-
-    <!--
-        Our Works
-        ==================================== -->
-
-<!--     <section id="works" class="works clearfix">
-        <div class="container">
-            <div class="row">
-
-                <div class="sec-title text-center">
-                    <h2>Works</h2>
-                    <div class="devider"><i class="fa fa-heart-o fa-lg"></i></div>
-                </div>
-
-                <div class="sec-sub-title text-center">
-                    <p>Take a look at some of our past works, along with proofs of concept and prototypes that you can look forward
-                        to future development on.
-                    </p>
-                </div>
-
-                <div class="work-filter wow fadeInRight animated" data-wow-duration="500ms">
-                    <ul class="text-center">
-                        <li><a href="javascript:;" data-filter="all" class="active filter">All</a></li>
-                        <li><a href="javascript:;" data-filter=".branding" class="filter">Real Estate</a></li>
-                        <li><a href="javascript:;" data-filter=".web" class="filter">Games</a></li>
-                        <li><a href="javascript:;" data-filter=".logo-design" class="filter">Virtual Reality</a></li>
-                        <li><a href="javascript:;" data-filter=".photography" class="filter">Digital Design</a></li>
+        <section class="contact" id="contact" aria-labelledby="contact-title">
+            <div class="wrap contact-grid">
+                <div class="reveal">
+                    <p class="eyebrow">Contact</p>
+                    <h2 class="section-title" id="contact-title">Tell us your thoughts.</h2>
+                    <p class="section-lede">Got something to let us know? Send us a message and we&rsquo;ll get back
+                        to you.</p>
+                    <ul class="contact-list">
+                        <li>
+                            <span class="focus-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                                    <path d="M3.5 6.5l8.5 6.5 8.5-6.5" />
+                                </svg>
+                            </span>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:support@kali-soft.com">support@kali-soft.com</a>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="focus-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16 16 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z" />
+                                </svg>
+                            </span>
+                            <div>
+                                <span class="contact-label">Phone</span>
+                                <a href="tel:+19493503140">(949) 350-3140</a>
+                            </div>
+                        </li>
                     </ul>
                 </div>
 
-            </div>
-        </div>
-
-        <div class="project-wrapper">
-
-            <figure class="mix work-item branding">
-                <img src="img/works/item-1.jpg" alt="">
-                <figcaption class="overlay">
-                    <a class="fancybox" rel="works" title="Write Your Image Caption Here" href="img/works/item-1.jpg"><i
-                            class="fa fa-eye fa-lg"></i></a>
-                    <h4>Labore et dolore magnam</h4>
-                    <p>Photography</p>
-                </figcaption>
-            </figure>
-
-            <figure class="mix work-item web">
-                <img src="img/works/item-2.jpg" alt="">
-                <figcaption class="overlay">
-                    <a class="fancybox" rel="works" title="Write Your Image Caption Here" href="img/works/item-2.jpg"><i
-                            class="fa fa-eye fa-lg"></i></a>
-                    <h4>Labore et dolore magnam</h4>
-                    <p>Photography</p>
-                </figcaption>
-            </figure>
-
-            <figure class="mix work-item logo-design">
-                <img src="img/works/item-3.jpg" alt="">
-                <figcaption class="overlay">
-                    <a class="fancybox" rel="works" title="Write Your Image Caption Here" href="img/works/item-3.jpg"><i
-                            class="fa fa-eye fa-lg"></i></a>
-                    <h4>Labore et dolore magnam</h4>
-                    <p>Photography</p>
-                </figcaption>
-            </figure>
-
-            <figure class="mix work-item photography">
-                <img src="img/works/item-4.jpg" alt="">
-                <figcaption class="overlay">
-                    <a class="fancybox" rel="works" title="Write Your Image Caption Here" href="img/works/item-4.jpg"><i
-                            class="fa fa-eye fa-lg"></i></a>
-                    <h4>Labore et dolore magnam</h4>
-                    <p>Photography</p>
-                </figcaption>
-            </figure>
-
-            <figure class="mix work-item branding">
-                <img src="img/works/item-5.jpg" alt="">
-                <figcaption class="overlay">
-                    <a class="fancybox" rel="works" title="Write Your Image Caption Here" href="img/works/item-5.jpg"><i
-                            class="fa fa-eye fa-lg"></i></a>
-                    <h4>Labore et dolore magnam</h4>
-                    <p>Photography</p>
-                </figcaption>
-            </figure>
-
-            <figure class="mix work-item web">
-                <img src="img/works/item-6.jpg" alt="">
-                <figcaption class="overlay">
-                    <a class="fancybox" rel="works" title="Write Your Image Caption Here" href="img/works/item-6.jpg"><i
-                            class="fa fa-eye fa-lg"></i></a>
-                    <h4>Labore et dolore magnam</h4>
-                    <p>Photography</p>
-                </figcaption>
-            </figure>
-
-            <figure class="mix work-item logo-design">
-                <img src="img/works/item-7.jpg" alt="">
-                <figcaption class="overlay">
-                    <a class="fancybox" rel="works" title="Write Your Image Caption Here" href="img/works/item-7.jpg"><i
-                            class="fa fa-eye fa-lg"></i></a>
-                    <h4>Labore et dolore magnam</h4>
-                    <p>Photography</p>
-                </figcaption>
-            </figure>
-
-            <figure class="mix work-item photography">
-                <img src="img/works/item-8.jpg" alt="">
-                <figcaption class="overlay">
-                    <a class="fancybox" rel="works" title="Write Your Image Caption Here" href="img/works/item-8.jpg"><i
-                            class="fa fa-eye fa-lg"></i></a>
-                    <h4>Labore et dolore magnam</h4>
-                    <p>Photography</p>
-                </figcaption>
-            </figure>
-
-        </div>
-
-
-    </section>
- -->
-    <!--
-        Contact Us
-        ==================================== -->
-
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="row mb50">
-
-                <div class="sec-title text-center mb50 wow fadeInDown animated" data-wow-duration="500ms">
-                    <h2>Contact Us!</h2>
-                    <div class="devider"><i class="fa fa-heart-o fa-lg"></i></div>
-                </div>
-
-                <div class="sec-sub-title text-center wow rubberBand animated" data-wow-duration="1000ms">
-                    <p>Got something to let us know? Send us an email and we'll get back to you!</p>
-                </div>
-
-                <!-- contact address -->
-                <div class="col-lg-3 col-md-3 col-sm-4 col-xs-12 wow fadeInLeft animated" data-wow-duration="500ms">
-                    <div class="contact-address">
-                        <h3>Tell us your thoughts!</h3>
-                        <p>Reach us at:</p>
-                        <p><a href="mailto:support@kali-soft.com">support@kali-soft.com</a></p>
-                        <p><a href="tel:+19493503140">(949) 350-3140</a></p>
+                <!-- GitHub Pages can't run server code, so js/site.js hands the message to the visitor's
+                     email app, pre-filled. Without JavaScript the form falls back to a plain mailto. -->
+                <form class="contact-form reveal d1" id="contact-form" action="mailto:support@kali-soft.com"
+                    method="post" enctype="text/plain">
+                    <h3>Say hello</h3>
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="name">Name</label>
+                            <input type="text" name="name" id="name" autocomplete="name" minlength="2" required>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input type="email" name="email" id="email" autocomplete="email" required>
+                        </div>
                     </div>
-                </div>
-                <!-- end contact address -->
-
-                <!-- contact form -->
-                <div class="col-lg-9 col-md-9 col-sm-8 col-xs-12 wow fadeInDown animated" data-wow-duration="500ms"
-                    data-wow-delay="300ms">
-                    <div class="contact-form">
-                        <h3>Say hello!</h3>
-                        <!-- Without JavaScript this falls back to the visitor's email app; with it, see the
-                             script at the bottom of the page. GitHub Pages cannot run server-side code. -->
-                        <form action="mailto:support@kali-soft.com" method="post" enctype="text/plain"
-                            id="contact-form">
-                            <div class="input-group name-email">
-                                <div class="input-field">
-                                    <label for="name" class="sr-only">Name</label>
-                                    <input type="text" name="name" id="name" placeholder="Name" class="form-control"
-                                        autocomplete="name" minlength="2" required>
-                                </div>
-                                <div class="input-field">
-                                    <label for="email" class="sr-only">Email</label>
-                                    <input type="email" name="email" id="email" placeholder="Email"
-                                        class="form-control" autocomplete="email" required>
-                                </div>
-                            </div>
-                            <div class="input-group">
-                                <label for="message" class="sr-only">Message</label>
-                                <textarea name="message" id="message" placeholder="Message" class="form-control"
-                                    required></textarea>
-                            </div>
-                            <div class="input-group">
-                                <input type="submit" id="form-submit" class="pull-right" value="Send message">
-                            </div>
-                            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
-                        </form>
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea name="message" id="message" rows="5" required></textarea>
                     </div>
-                </div>
-                <!-- end contact form -->
-
-
+                    <div class="form-footer">
+                        <p class="form-hint">Opens your email app with your message ready to send.</p>
+                        <button class="btn btn-primary" type="submit">Send message
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14M13 6l6 6-6 6" />
+                            </svg>
+                        </button>
+                    </div>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </form>
             </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="brand" href="#top">
+                <span class="brand-tile"><img src="img/mark.webp" alt="" width="20" height="22"></span>
+                Kali-Soft
+            </a>
+            <p class="footer-meta">&copy; <span id="year">2026</span> Kali-Soft. Software &amp; application
+                development.</p>
+            <a class="back-top" href="#top">Back to top
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 19V5M6 11l6-6 6 6" />
+                </svg>
+            </a>
         </div>
-
-        <!-- Google map -->
-        <!-- <div id="map_canvas" class="wow bounceInDown animated" data-wow-duration="500ms"></div> -->
-        <!-- End Google map -->
-
-    </section>
-
-    <!--
-        End Contact Us
-        ==================================== -->
-
-
-
-    <a href="javascript:void(0);" id="back-top"><i class="fa fa-angle-up fa-3x"></i></a>
-
-    <!-- Essential jQuery Plugins
-		================================================== -->
-    <!-- Main jQuery -->
-    <script src="js/jquery-1.11.1.min.js"></script>
-    <!-- Single Page Nav -->
-    <script src="js/jquery.singlePageNav.min.js"></script>
-    <!-- Twitter Bootstrap -->
-    <script src="js/bootstrap.min.js"></script>
-    <!-- jquery.fancybox.pack -->
-    <script src="js/jquery.fancybox.pack.js"></script>
-    <!-- jquery.mixitup.min -->
-    <script src="js/jquery.mixitup.min.js"></script>
-    <!-- jquery.parallax -->
-    <script src="js/jquery.parallax-1.1.3.js"></script>
-    <!-- jquery.countTo -->
-    <script src="js/jquery-countTo.js"></script>
-    <!-- jquery.appear -->
-    <script src="js/jquery.appear.js"></script>
-    <!-- jquery easing -->
-    <script src="js/jquery.easing.min.js"></script>
-    <!-- jquery easing -->
-    <script src="js/wow.min.js"></script>
-    <script>
-        var wow = new WOW({
-            boxClass: 'wow',      // animated element css class (default is wow)
-            animateClass: 'animated', // animation css class (default is animated)
-            offset: 120,          // distance to the element when triggering the animation (default is 0)
-            mobile: false,       // trigger animations on mobile devices (default is true)
-            live: true        // act on asynchronously loaded content (default is true)
-        }
-        );
-        wow.init();
-    </script>
-    <!-- Custom Functions -->
-    <script src="js/custom.js"></script>
-
-    <script>
-        /* ========================================================================= */
-        /*	Contact Form
-        /*	GitHub Pages is static, so the message is handed to the visitor's email
-        /*	app, pre-filled. Swap this for a form service later if wanted.
-        /* ========================================================================= */
-        (function () {
-            var form = document.getElementById('contact-form');
-            var status = document.getElementById('form-status');
-            var to = 'support@kali-soft.com';
-
-            function field(id) { return document.getElementById(id); }
-
-            // "required" accepts whitespace-only input, so check trimmed values too.
-            ['name', 'message'].forEach(function (id) {
-                field(id).addEventListener('input', function () { this.setCustomValidity(''); });
-            });
-
-            form.addEventListener('submit', function (event) {
-                event.preventDefault();
-
-                var name = field('name').value.trim();
-                var email = field('email').value.trim();
-                var message = field('message').value.trim();
-
-                if (name.length < 2) {
-                    field('name').setCustomValidity('Please enter your name.');
-                } else if (!message) {
-                    field('message').setCustomValidity('Please write a message.');
-                }
-                if (!form.reportValidity()) return;
-
-                var subject = 'Website message from ' + name;
-                var body = message + '\n\n---\nFrom: ' + name + '\nEmail: ' + email;
-
-                window.location.href = 'mailto:' + to +
-                    '?subject=' + encodeURIComponent(subject) +
-                    '&body=' + encodeURIComponent(body);
-
-                status.innerHTML = 'Your email app should open with your message ready to send. ' +
-                    'If it doesn\u2019t, email us at <a href="mailto:' + to + '">' + to + '</a>.';
-            });
-        })();
-    </script>
+    </footer>
 </body>
 
 </html>
