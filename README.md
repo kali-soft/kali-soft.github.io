@@ -12,8 +12,9 @@ It is a single static page served by GitHub Pages from the `master` branch, on t
 | `css/site.css` | All styles. Colours, fonts and spacing are set as variables at the top. |
 | `js/site.js` | Mobile menu, current-section highlight, scroll-in fades and the contact form. No libraries. |
 | `fonts/` | Inter, Space Grotesk and JetBrains Mono, hosted here, with their SIL Open Font License files. |
-| `img/mark.webp` | The logo mark used on the page. |
-| `img/logo.png` | The original full-size logo artwork. |
+| `img/mark.webp` | The logo mark used on the page, made from `img/logo-on-dark.png`. |
+| `img/logo.png` | The original full-size logo artwork, for light backgrounds. |
+| `img/logo-on-dark.png` | The same artwork with a lighter teal S (`#4FA6BD`, shadow `#1A6178`) for dark backgrounds. |
 | `img/og-image.jpg` | The image shown when the site is shared in chats and on social media. |
 | `img/icon-512.png`, `favicon.ico`, `apple-touch-icon.png` | Icons for search results, browser tabs and phone home screens. |
 
@@ -28,7 +29,7 @@ Then open <http://localhost:8000>.
 ## Notes
 
 - **Contact form:** GitHub Pages can't run server code, so the form opens the visitor's email app with their message ready to send to support@kali-soft.com. To have messages sent straight from the page, point the form at a form service such as Formspree or Web3Forms; the handler is at the bottom of `js/site.js`.
-- **Brand colours** are all sampled from the logo: ink `#06232D`, petrol `#004258`, gold `#D3C970`, olive `#746B19`, plus cream `#F4F1E1` behind the mark. The logo's S matches the dark background, so the mark always sits on a cream tile.
+- **Brand colours** are all sampled from the logo: ink `#06232D`, petrol `#004258`, gold `#D3C970`, olive `#746B19`. The original logo's S is the same petrol as the page background, so the site uses `img/logo-on-dark.png`, which lightens the S. Use the original `img/logo.png` on white or light backgrounds.
 - **Motion** is skipped for visitors who turn on "reduce motion" in their device settings, and nothing on the page depends on JavaScript to be visible.
 
 The site began as the free "Brandi" template by Themefisher (MIT license, see `LICENSE`). The 2026 redesign replaced all of the template's code and images.
