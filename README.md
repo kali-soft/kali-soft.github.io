@@ -16,7 +16,8 @@ It is a single static page served by GitHub Pages from the `master` branch, on t
 | `img/logo.png` | The original full-size logo artwork, for light backgrounds. |
 | `img/logo-on-dark.png` | The same artwork with a lighter teal S (`#4FA6BD`, shadow `#1A6178`) for dark backgrounds. |
 | `img/og-image.jpg` | The image shown when the site is shared in chats and on social media. |
-| `img/icon-512.png`, `favicon.ico`, `apple-touch-icon.png` | Icons for search results, browser tabs and phone home screens. |
+| `favicon.svg` | Browser tab icon. It shows the mark on a dark tile in light-themed browsers and the bare mark in dark-themed ones (Chrome, Edge, Firefox). |
+| `img/icon-512.png`, `favicon.ico`, `apple-touch-icon.png` | Icons for search results, phone home screens, and tabs in browsers that don't use the SVG (Safari). |
 
 ## Preview locally
 
