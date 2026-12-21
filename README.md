@@ -1,6 +1,6 @@
 # kali-soft.com
 
-The website for Kali-Soft, a software studio building applications for real estate management, video games and virtual reality.
+The website for Kali-Soft, the maker of OpenBook (bookkeeping) and BCHT (property management for single-family rentals). It also builds games and virtual reality.
 
 It is a single static page served by GitHub Pages from the `master` branch, on the custom domain in `CNAME`. There is no build step: edit the files and push.
 
@@ -8,13 +8,14 @@ It is a single static page served by GitHub Pages from the `master` branch, on t
 
 | Path | What it is |
 |---|---|
-| `index.html` | The page: header, hero, "What we build", contact, footer. Also holds the meta tags, link-preview tags and search-engine data. |
+| `index.html` | The page: header, hero, "What we build", products, contact, footer. Also holds the meta tags, link-preview tags and search-engine data. |
 | `css/site.css` | All styles. Colours, fonts and spacing are set as variables at the top. |
 | `js/site.js` | Mobile menu, current-section highlight, scroll-in fades and the contact form. No libraries. |
 | `fonts/` | Inter, Space Grotesk and JetBrains Mono, hosted here, with their SIL Open Font License files. |
 | `img/mark.webp` | The logo mark used on the page, made from `img/logo-on-dark.png`. |
 | `img/logo.png` | The original full-size logo artwork, for light backgrounds. |
 | `img/logo-on-dark.png` | The same artwork with a lighter teal S (`#4FA6BD`, shadow `#1A6178`) for dark backgrounds. |
+| `img/openbook.webp`, `img/bcht.webp` | The product icons, made from the app icons in the OpenBookMobileApp and BCHTMobile repositories. |
 | `img/og-image.jpg` | The image shown when the site is shared in chats and on social media. |
 | `img/icon-512.png`, `favicon.ico`, `apple-touch-icon.png` | Icons for search results, browser tabs and phone home screens. |
 
