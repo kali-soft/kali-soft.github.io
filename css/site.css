@@ -59,7 +59,7 @@
 *::before,
 *::after { box-sizing: border-box; }
 
-body, h1, h2, h3, p, ul, figure { margin: 0; }
+body, h1, h2, h3, h4, p, ul, figure { margin: 0; }
 ul { padding: 0; list-style: none; }
 
 html {
@@ -387,6 +387,79 @@ button, input, textarea { font: inherit; color: inherit; }
   line-height: 1.6;
 }
 
+/* ---------- Products ---------- */
+
+.products {
+  padding: 112px 0 120px;
+  border-top: 1px solid var(--hairline);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 56px;
+}
+
+.product {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 36px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(0, 66, 88, .32);
+}
+
+.product-head {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.product-icon { flex: none; border-radius: 14px; }
+
+.product h3 {
+  font: 600 28px/1.15 var(--display);
+  letter-spacing: -.02em;
+}
+
+.product-tag {
+  margin-top: 4px;
+  color: var(--gold);
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.product-desc { margin-top: 24px; text-wrap: pretty; }
+
+.product-features {
+  display: grid;
+  gap: 18px;
+  width: 100%;
+  margin: 28px 0;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.product h4 { font: 600 16px/1.4 var(--body); }
+
+.product-features p,
+.product-mobile p {
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.product-mobile {
+  width: 100%;
+  margin-bottom: 32px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.product .btn { margin-top: auto; }
+
 /* ---------- Contact ---------- */
 
 .contact {
@@ -591,6 +664,7 @@ button, input, textarea { font: inherit; color: inherit; }
   .hero-grid { grid-template-columns: 1fr; }
   .hero-mark { display: none; }
   .focus { grid-template-columns: 1fr; }
+  .product-grid { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; gap: 48px; }
 }
 
@@ -643,6 +717,11 @@ button, input, textarea { font: inherit; color: inherit; }
   .hero-ctas .btn { flex: 1 1 auto; }
   .build { margin-top: 64px; }
   .focus-item { padding: 22px 20px; }
+
+  .products { padding: 80px 0 88px; }
+  .product-grid { margin-top: 40px; }
+  .product { padding: 24px 20px; }
+  .product .btn { width: 100%; }
 
   .contact { padding: 80px 0 88px; }
   .contact-form { padding: 24px 20px; }
