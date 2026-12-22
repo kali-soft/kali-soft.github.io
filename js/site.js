@@ -120,8 +120,4 @@
         status.innerHTML = 'Your email app should open with your message ready to send. ' +
             'If it doesn\u2019t, email us at <a href="mailto:' + to + '">' + to + '</a>.';
     });
-
-    /* ---------- Footer year ---------- */
-
-    field('year').textContent = new Date().getFullYear();
 })();
