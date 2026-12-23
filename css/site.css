@@ -32,18 +32,19 @@
 /* ---------- Tokens ---------- */
 
 :root {
-  --ink: #06232D;      /* shadow inside the S: page background */
-  --ink-2: #072833;    /* slightly lifted background for alternating sections */
-  --petrol: #004258;   /* the S: surfaces and glow */
-  --gold: #D3C970;     /* face of the K: the one accent */
-  --gold-hi: #E2DA92;
-  --olive: #746B19;    /* side of the K: depth */
-  --text: #F2F4F3;
-  --muted: #A9BAC3;
-  --error: #F0A28C;
+  --page: #F3F7F8;     /* page background: light, so the logo's petrol S stands out */
+  --page-2: #E6EEF0;   /* slightly deeper background for alternating sections */
+  --card: #FFFFFF;     /* cards, form fields, menu */
+  --petrol: #004258;   /* the S: buttons and focus */
+  --petrol-hi: #0A5A75;
+  --gold: #D3C970;     /* face of the K: decoration only, too pale for text */
+  --olive: #746B19;    /* side of the K: accent text and icons */
+  --text: #06232D;     /* shadow inside the S */
+  --muted: #46606B;
+  --error: #B3402A;
 
-  --line: rgba(211, 201, 112, .16);
-  --hairline: rgba(242, 244, 243, .08);
+  --line: rgba(0, 66, 88, .16);
+  --hairline: rgba(0, 66, 88, .12);
 
   --display: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -68,7 +69,7 @@ html {
 }
 
 body {
-  background: var(--ink);
+  background: var(--page);
   color: var(--text);
   font: 400 17px/1.6 var(--body);
   -webkit-font-smoothing: antialiased;
@@ -80,7 +81,7 @@ img, svg { display: block; }
 button, input, textarea { font: inherit; color: inherit; }
 
 :focus-visible {
-  outline: 2px solid var(--gold);
+  outline: 2px solid var(--petrol);
   outline-offset: 3px;
   border-radius: 4px;
 }
@@ -112,8 +113,8 @@ button, input, textarea { font: inherit; color: inherit; }
   z-index: 100;
   padding: 10px 16px;
   border-radius: 8px;
-  background: var(--gold);
-  color: var(--ink);
+  background: var(--petrol);
+  color: #FFFFFF;
   font-weight: 600;
   transform: translateY(-200%);
 }
@@ -129,7 +130,7 @@ button, input, textarea { font: inherit; color: inherit; }
   font: 500 13px/1.3 var(--mono);
   letter-spacing: .1em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--olive);
 }
 
 .eyebrow::before {
@@ -172,16 +173,14 @@ button, input, textarea { font: inherit; color: inherit; }
 .btn:focus-visible { border-radius: 8px; }
 .btn svg { width: 18px; height: 18px; flex: none; }
 
-.btn-primary { background: var(--gold); color: var(--ink); }
-.btn-primary:hover { background: var(--gold-hi); }
+.btn-primary { background: var(--petrol); color: #FFFFFF; }
+.btn-primary:hover { background: var(--petrol-hi); }
 
-.btn-ghost { border-color: rgba(242, 244, 243, .22); color: var(--text); }
-.btn-ghost:hover { border-color: var(--gold); }
+.btn-ghost { border-color: rgba(0, 66, 88, .4); color: var(--text); }
+.btn-ghost:hover { border-color: var(--petrol); }
 
 .btn-sm { height: 40px; padding: 0 18px; font-size: 14px; }
 
-/* The page uses img/logo-on-dark.png's colours: the original petrol S
-   matches the background, so the dark-background version lightens it. */
 .brand {
   display: inline-flex;
   align-items: center;
@@ -198,7 +197,7 @@ button, input, textarea { font: inherit; color: inherit; }
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(6, 35, 45, .78);
+  background: rgba(243, 247, 248, .85);
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--hairline);
@@ -262,14 +261,14 @@ button, input, textarea { font: inherit; color: inherit; }
   padding: 88px 0 96px;
 }
 
-.hero::before { /* petrol glow behind the mark, olive warmth bottom-left */
+.hero::before { /* soft petrol tint behind the mark, gold warmth bottom-left */
   content: "";
   position: absolute;
   inset: 0;
   z-index: -2;
   background:
-    radial-gradient(55% 65% at 78% 30%, rgba(0, 66, 88, .95) 0%, rgba(0, 66, 88, 0) 70%),
-    radial-gradient(40% 45% at 8% 100%, rgba(116, 107, 25, .18) 0%, rgba(116, 107, 25, 0) 70%);
+    radial-gradient(55% 65% at 78% 30%, rgba(0, 66, 88, .13) 0%, rgba(0, 66, 88, 0) 70%),
+    radial-gradient(40% 45% at 8% 100%, rgba(211, 201, 112, .28) 0%, rgba(211, 201, 112, 0) 70%);
 }
 
 .hero::after { /* faint engineering grid, fading out at the edges */
@@ -278,8 +277,8 @@ button, input, textarea { font: inherit; color: inherit; }
   inset: 0;
   z-index: -1;
   background-image:
-    linear-gradient(rgba(211, 201, 112, .07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(211, 201, 112, .07) 1px, transparent 1px);
+    linear-gradient(rgba(0, 66, 88, .06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 66, 88, .06) 1px, transparent 1px);
   background-size: 56px 56px;
   background-position: -1px -1px;
   -webkit-mask-image: radial-gradient(65% 60% at 70% 32%, #000 10%, transparent 75%);
@@ -300,7 +299,7 @@ button, input, textarea { font: inherit; color: inherit; }
   text-wrap: balance;
 }
 
-.hero h1 em { font-style: normal; color: var(--gold); }
+.hero h1 em { font-style: normal; color: var(--olive); }
 
 .hero-lede {
   max-width: 33em;
@@ -318,24 +317,14 @@ button, input, textarea { font: inherit; color: inherit; }
 }
 
 .hero-mark {
-  position: relative;
-  isolation: isolate;
   width: min(100%, 320px);
   margin: 0 32px 0 auto;
-}
-
-.hero-mark::before { /* soft teal halo behind the mark */
-  content: "";
-  position: absolute;
-  inset: -20% -28%;
-  z-index: -1;
-  background: radial-gradient(closest-side, rgba(79, 166, 189, .2), rgba(79, 166, 189, 0));
 }
 
 .hero-mark img {
   width: 100%;
   height: auto;
-  filter: drop-shadow(0 32px 40px rgba(0, 0, 0, .45));
+  filter: drop-shadow(0 28px 32px rgba(6, 35, 45, .22));
 }
 
 /* ---------- What we build ---------- */
@@ -358,7 +347,7 @@ button, input, textarea { font: inherit; color: inherit; }
   align-items: flex-start;
   gap: 18px;
   padding: 28px;
-  background: rgba(6, 35, 45, .9);
+  background: var(--card);
 }
 
 .focus-icon {
@@ -368,9 +357,9 @@ button, input, textarea { font: inherit; color: inherit; }
   width: 44px;
   height: 44px;
   border-radius: 10px;
-  color: var(--gold);
-  background: rgba(211, 201, 112, .1);
-  box-shadow: inset 0 0 0 1px rgba(211, 201, 112, .2);
+  color: var(--olive);
+  background: rgba(211, 201, 112, .28);
+  box-shadow: inset 0 0 0 1px rgba(116, 107, 25, .25);
 }
 
 .focus-icon svg { width: 22px; height: 22px; }
@@ -408,7 +397,7 @@ button, input, textarea { font: inherit; color: inherit; }
   padding: 36px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: rgba(0, 66, 88, .32);
+  background: var(--card);
 }
 
 .product-head {
@@ -417,7 +406,7 @@ button, input, textarea { font: inherit; color: inherit; }
   gap: 18px;
 }
 
-.product-icon { flex: none; border-radius: 14px; }
+.product-icon { flex: none; border-radius: 14px; box-shadow: 0 0 0 1px var(--line); }
 
 .product h3 {
   font: 600 28px/1.15 var(--display);
@@ -426,7 +415,7 @@ button, input, textarea { font: inherit; color: inherit; }
 
 .product-tag {
   margin-top: 4px;
-  color: var(--gold);
+  color: var(--olive);
   font-size: 15px;
   line-height: 1.4;
 }
@@ -465,7 +454,7 @@ button, input, textarea { font: inherit; color: inherit; }
 .contact {
   padding: 112px 0 120px;
   border-top: 1px solid var(--hairline);
-  background: var(--ink-2);
+  background: var(--page-2);
 }
 
 .contact-grid {
@@ -500,18 +489,18 @@ button, input, textarea { font: inherit; color: inherit; }
 
 .contact-list a {
   font-weight: 500;
-  border-bottom: 1px solid rgba(211, 201, 112, .45);
+  border-bottom: 1px solid rgba(116, 107, 25, .55);
   transition: color .2s, border-color .2s;
 }
 
-.contact-list a:hover { color: var(--gold); border-color: var(--gold); }
+.contact-list a:hover { color: var(--olive); border-color: var(--gold); }
 
 .contact-form {
   padding: 36px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: rgba(0, 66, 88, .32);
-  box-shadow: 0 40px 80px -40px rgba(0, 0, 0, .6);
+  background: var(--card);
+  box-shadow: 0 40px 80px -40px rgba(6, 35, 45, .3);
 }
 
 .contact-form h3 {
@@ -540,9 +529,9 @@ button, input, textarea { font: inherit; color: inherit; }
   display: block;
   width: 100%;
   padding: 12px 14px;
-  border: 1px solid #708186; /* 3.5:1 against the card, so fields are easy to find */
+  border: 1px solid #7A8D95; /* 3.4:1 against the card, so fields are easy to find */
   border-radius: 8px;
-  background: var(--ink);
+  background: var(--card);
   font-size: 16px; /* 16px stops iOS zooming in on focus */
   line-height: 1.5;
   transition: border-color .2s, box-shadow .2s;
@@ -551,13 +540,13 @@ button, input, textarea { font: inherit; color: inherit; }
 .field textarea { min-height: 148px; resize: vertical; }
 
 .field input:hover,
-.field textarea:hover { border-color: #9AA9AE; }
+.field textarea:hover { border-color: #4F656E; }
 
 .field input:focus,
 .field textarea:focus {
   outline: none;
-  border-color: var(--gold);
-  box-shadow: 0 0 0 3px rgba(211, 201, 112, .22);
+  border-color: var(--petrol);
+  box-shadow: 0 0 0 3px rgba(0, 66, 88, .18);
 }
 
 .field input:user-invalid,
@@ -582,14 +571,14 @@ button, input, textarea { font: inherit; color: inherit; }
   padding: 14px 16px;
   border-left: 2px solid var(--gold);
   border-radius: 4px;
-  background: rgba(211, 201, 112, .08);
+  background: rgba(211, 201, 112, .22);
   font-size: 15px;
 }
 
 .form-status:empty { display: none; }
 
 .form-status a {
-  color: var(--gold);
+  color: var(--olive);
   border-bottom: 1px solid currentColor;
 }
 
@@ -598,7 +587,7 @@ button, input, textarea { font: inherit; color: inherit; }
 .site-footer {
   padding: 36px 0;
   border-top: 1px solid var(--hairline);
-  background: var(--ink);
+  background: var(--page);
 }
 
 .footer-inner {
@@ -688,8 +677,8 @@ button, input, textarea { font: inherit; color: inherit; }
     gap: 4px;
     padding: 12px 20px 24px;
     border-bottom: 1px solid var(--hairline);
-    background: var(--ink);
-    box-shadow: 0 30px 40px -20px rgba(0, 0, 0, .6);
+    background: var(--card);
+    box-shadow: 0 30px 40px -20px rgba(6, 35, 45, .3);
   }
 
   .js .nav-open .nav { display: flex; }
